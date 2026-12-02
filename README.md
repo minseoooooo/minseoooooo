@@ -39,16 +39,12 @@ Mar 2025 – Mar 2026 | 1 year
 
 ---
 
+
 ## 03 / Selected Repositories
 
 | Project | Engineering focus | Source code |
 | :--- | :--- | :--- |
-| **FoodieBuddy** | Spring Boot / FastAPI / API-based RAG | [Backend](https://github.com/Powerful-Unicorn/FoodieBuddy_Server) · [AI Chat](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat) |
-| **Here&Hear** | SSE / Geospatial filtering / STT & TTS | [Backend](https://github.com/minseoooooo/HEARO-BE) · [Frontend](https://github.com/minseoooooo/HEARO-FE) |
-| **EVERYHEALTH** | Kotlin / Room / Android | [Android](https://github.com/Solution-Challenge-HMH/every-health-android) |
+| **[FoodieBuddy](https://github.com/Powerful-Unicorn)** | Spring Boot / FastAPI / API-based RAG | [Backend](https://github.com/Powerful-Unicorn/FoodieBuddy_Server) · [AI Chat](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat) |
+| **[Here&Hear](https://github.com/minseoooooo/HEARO-BE)** | SSE / Geospatial filtering / STT & TTS | [Backend](https://github.com/minseoooooo/HEARO-BE) · [Frontend](https://github.com/minseoooooo/HEARO-FE) |
+| **[EVERYHEALTH](https://github.com/Solution-Challenge-HMH)** | Kotlin / Room / Android | [Android](https://github.com/Solution-Challenge-HMH/every-health-android) |
 
-**FoodieBuddy — Team Lead & Backend Developer (2024)**
-- Excellence Award, Computer Science Capstone Project, Ewha Womans University
-- Excellence Award (Korea Tourism Organization President’s Award), Korea Tourism Data Lab Use Case Competition
-
-**EVERYHEALTH — 2024 Google Solution Challenge**
