@@ -1,37 +1,25 @@
-<h1 align="center">Minseo Son</h1>
+# Minseo Son
 
-<p align="center">
-  <b>Backend Engineering &nbsp; / &nbsp; Computer Systems &nbsp; / &nbsp; AI Research</b><br>
-  Computer Science and Engineering undergraduate at Ewha Womans University<br>
-  Seoul, South Korea
-</p>
+**Backend Engineering / Computer Systems / AI Research**
 
-<p align="center">
-  <a href="https://minseoooooo.github.io">Personal Website ↗</a>
-</p>
+Computer Science and Engineering undergraduate at Ewha Womans University, Seoul, South Korea.
 
-<p align="center">
-  <a href="#research-experience">Research</a> &nbsp;|&nbsp;
-  <a href="#professional-experience">Experience</a> &nbsp;|&nbsp;
-  <a href="#selected-projects">Projects</a> &nbsp;|&nbsp;
-  <a href="#education--recognition">Education</a> &nbsp;|&nbsp;
-  <a href="#technical-toolkit">Technical Toolkit</a>
-</p>
+[Personal Website ↗](https://minseoooooo.github.io)
 
----
+[Research](#research-experience) / [Experience](#professional-experience) / [Projects](#selected-projects) / [Technical Toolkit](#technical-toolkit) / [Research Interests](#what-i-want-to-explore-next)
 
 ## About Me
 
 I have spent a year working as a backend engineering intern and am currently an undergraduate researcher at SMSLab. My interests lie at the intersection of software engineering, computer systems, and AI systems.
 
-**What I enjoy most about engineering is figuring out why a system behaves the way it does.** I am particularly interested in hidden assumptions, unexpected interactions between components, and how to distinguish a plausible explanation from one supported by evidence.
+> **What I enjoy most about engineering is figuring out why a system behaves the way it does.**
 
----
+I am particularly interested in hidden assumptions, unexpected interactions between components, and how to distinguish a plausible explanation from one supported by evidence.
 
 ## Research Experience
 
-### Undergraduate Research Assistant — SMSLab, Ewha Womans University
-`Sep 2026 – Present` · Seoul, South Korea
+### Undergraduate Research Assistant | SMSLab, Ewha Womans University
+*Sep 2026 – Present | Seoul, South Korea*
 
 I work on integrating large language models (LLMs) into agent-based models (ABMs) for housing-market simulation. The research explores how LLM-driven household decisions can influence aggregate simulation outcomes.
 
@@ -42,16 +30,14 @@ I work on integrating large language models (LLMs) into agent-based models (ABMs
 
 This work has led me to develop a particular interest in reproducibility and the evaluation of AI-enabled systems: how to isolate influential variables, design controlled comparisons, and determine whether observed differences are meaningful.
 
----
-
 ## Professional Experience
 
 ### Backend Engineering Intern
-`Mar 2025 – Mar 2026` · 1 year
+*Mar 2025 – Mar 2026 | 1 year*
 
 Worked on the development and maintenance of an HR software product for one year, implementing backend features, investigating technical issues, and collaborating with frontend developers and other team members.
 
-#### Selected engineering experiences
+**Selected engineering experiences**
 
 - **Database access optimization:** replaced repeated database queries inside a loop with batch retrieval. Used request-level query counts to verify the change without relying solely on reproducing production-scale traffic.
 - **Concurrency and reliability:** investigated the interaction between parallel GPT API requests and a circuit breaker, and introduced explicit concurrency control to address the issue.
@@ -60,24 +46,26 @@ Worked on the development and maintenance of an HR software product for one year
 
 These experiences shaped my approach to engineering: identify the underlying assumption, narrow down the cause, and choose a verification method that directly tests the proposed explanation.
 
----
-
 ## Selected Projects
 
-| Project | Engineering focus | Repository links |
+| Project | Engineering focus | Core technologies |
 | --- | --- | --- |
-| **FoodieBuddy** | Multimodal AI, RAG, backend architecture | [Spring Boot](https://github.com/Powerful-Unicorn/FoodieBuddy_Server) / [FastAPI](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat) |
-| **Here&Hear** | Real-time events, location-aware messaging | [Backend](https://github.com/minseoooooo/HEARO-BE) / [Frontend](https://github.com/minseoooooo/HEARO-FE) |
-| **EVERYHEALTH** | Android, local data, API integration | [Android](https://github.com/Solution-Challenge-HMH/every-health-android) |
+| [FoodieBuddy](#foodiebuddy--multimodal-ai-and-backend-systems) | Multimodal AI, RAG, backend architecture | Spring Boot, FastAPI, GPT-4o |
+| [Here&Hear](#herehear--real-time-location-based-messaging) | Real-time events, location-aware messaging | Spring Boot, SSE, Next.js |
+| [EVERYHEALTH](#everyhealth--android-application-development) | Android, local data, API integration | Kotlin, Room, Retrofit |
 
 ### FoodieBuddy — Multimodal AI and Backend Systems
-`2024` · Undergraduate Capstone Project · **Team Leader & Backend Developer**
+*2024 | Undergraduate Capstone Project | Team Leader & Backend Developer*
+
+**Repositories:** [Project Overview](https://github.com/Powerful-Unicorn) | [Spring Boot Backend](https://github.com/Powerful-Unicorn/FoodieBuddy_Server) | [AI Chat Server](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat)
 
 A Korean food discovery service for international users with dietary restrictions. FoodieBuddy combines multimodal conversational AI, ingredient retrieval, and personalized recommendations.
 
 I was the team leader and contributed to both the Spring Boot application backend and the Python AI chat server.
 
-#### Technical highlights
+**Recognition (2024):** Excellence Award, Computer Science Capstone Project, Ewha Womans University; Excellence Award (Korea Tourism Organization President’s Award), Korea Tourism Data Lab Use Case Competition.
+
+**Technical highlights**
 
 - **Dual-backend architecture:** Spring Boot for user profiles, dietary restrictions, bookmarks, and ratings; FastAPI for AI orchestration and conversational features, with a shared MySQL database.
 - **Multimodal interaction:** WebSocket-based text and image exchange, GPT-4o for menu and dish analysis, and LangChain for multi-turn conversational context.
@@ -85,15 +73,15 @@ I was the team leader and contributed to both the Spring Boot application backen
 - **Recommendation prototype:** combines dietary profiles and a rating-based collaborative-filtering approach using cosine similarity with LLM-generated recommendations.
 - **Deployment configuration:** Docker, GitHub Actions, Amazon EC2 and Amazon RDS.
 
-**Repositories:** [Project Overview](https://github.com/Powerful-Unicorn) | [Spring Boot Backend](https://github.com/Powerful-Unicorn/FoodieBuddy_Server) | [AI Chat Server](https://github.com/Powerful-Unicorn/FoodieBuddy_Server_Chat)
-
-<br>
+---
 
 ### Here&Hear — Real-Time, Location-Based Messaging
 
+**Repositories:** [Backend](https://github.com/minseoooooo/HEARO-BE) | [Frontend](https://github.com/minseoooooo/HEARO-FE)
+
 A location-aware messaging prototype that connects text and voice messages with physical places.
 
-#### Technical highlights across the backend and frontend repositories
+**Technical highlights across the backend and frontend repositories**
 
 - **Real-time backend:** Spring Boot backend with Server-Sent Events (SSE) for real-time delivery of nearby messages, including subscriber lifecycle management and geographic distance filtering using the Haversine formula.
 - **Speech processing and storage:** Integration with OpenAI speech-to-text and text-to-speech APIs, Amazon S3 for audio storage, and presigned URLs for audio access.
@@ -102,40 +90,21 @@ A location-aware messaging prototype that connects text and voice messages with 
 
 > **Project status:** The repositories represent development snapshots of the prototype. End-to-end compatibility between the current frontend and backend versions has not been verified.
 
-**Repositories:** [Backend](https://github.com/minseoooooo/HEARO-BE) | [Frontend](https://github.com/minseoooooo/HEARO-FE)
-
-<br>
+---
 
 ### EVERYHEALTH — Android Application Development
-`2024` · Google Solution Challenge
+*2024 | Google Solution Challenge*
+
+**Repositories:** [Android Repository](https://github.com/Solution-Challenge-HMH/every-health-android)
 
 An Android application designed to support exercise discovery, personalized recommendations, and workout planning for people with physical disabilities.
 
-#### Technical highlights of the Android client
+**Technical highlights of the Android client**
 
 - **Application architecture:** Kotlin and MVVM-style components using ViewModel, LiveData, Flow, and coroutines.
 - **Local persistence:** Room and SQLite for local exercise and schedule management, with observable data access.
 - **API integration and authentication:** Retrofit and OkHttp for backend integration, and Google Sign-In and Firebase Authentication for account access.
 - **Workout features:** Calendar-based workout planning, exercise bookmarks, progress tracking, and a stopwatch.
-
-**Repositories:** [Android Repository](https://github.com/Solution-Challenge-HMH/every-health-android)
-
----
-
-## Education & Recognition
-
-### Ewha Womans University
-
-Undergraduate studies in Computer Science and Engineering, with a second major in the Scranton Honors Program (Digital Humanities).
-
-| Year | Honors & Awards |
-| --- | --- |
-| 2024 | **Excellence Award**, Computer Science Capstone Project |
-| 2024 | **Excellence Award (Korea Tourism Organization President’s Award)**, Korea Tourism Data Lab Use Case Competition |
-| Spring and Fall 2021 | **Dean’s List** |
-| Spring and Fall 2021 | **Full-Tuition Scholarship (H4)**, Scranton Honors Program |
-
----
 
 ## Technical Toolkit
 
@@ -147,8 +116,6 @@ Undergraduate studies in Computer Science and Engineering, with a second major i
 | Real-Time Communication | WebSocket, Server-Sent Events |
 | Infrastructure | Linux, Docker, AWS EC2, RDS, S3, GitHub Actions |
 | Application Development | Android, Room, Retrofit, Next.js, React |
-
----
 
 ## What I Want to Explore Next
 
